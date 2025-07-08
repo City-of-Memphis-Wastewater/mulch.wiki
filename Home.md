@@ -16,9 +16,9 @@ This wiki is your starting point for understanding how to use, contribute to, an
 
 Start here if you're new to Mulch:
 
-* [[Installation Guide](https://chatgpt.com/c/Installation)](./Installation)
-* [[First Project Walkthrough](https://chatgpt.com/c/Getting-Started)](./Getting-Started)
-* [[Configuration File Format](https://chatgpt.com/c/Scaffold-Config)](./Scaffold-Config)
+* [Installation Guide](./Installation)
+* [First Project Walkthrough](./Getting-Started)
+* [Configuration File Format](./Scaffold-Config)
 
 ---
 
@@ -31,8 +31,8 @@ Start here if you're new to Mulch:
 
 More:
 
-* [[Command Reference](https://chatgpt.com/c/CLI-Reference)](./CLI-Reference)
-* [[Template Syntax (Jinja2)](https://chatgpt.com/c/Template-Guide)](./Template-Guide)
+* [Command Reference](./CLI-Reference)
+* [Template Syntax (Jinja2)](./Template-Guide)
 
 ---
 
@@ -40,9 +40,9 @@ More:
 
 Want to contribute or extend Mulch?
 
-* [[Development Setup](https://chatgpt.com/c/Contributing)](./Contributing)
-* [[Design Goals & Philosophy](https://chatgpt.com/c/Design-Overview)](./Design-Overview)
-* [[Changelog](https://chatgpt.com/CHANGELOG)](../CHANGELOG)
+* [Development Setup](./Contributing)
+* [Design Goals & Philosophy](./Design-Overview)
+* [Changelog](./CHANGELOG)
 
 ---
 
