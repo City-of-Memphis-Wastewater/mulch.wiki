@@ -48,7 +48,7 @@ Want to contribute or extend Mulch?
 
 ## 💬 Support & Feedback
 
-Have questions or ideas? Start a [[Discussion](https://github.com/your-org/mulch/discussions)](https://github.com/your-org/mulch/discussions) or open an [[Issue](https://github.com/your-org/mulch/issues)](https://github.com/your-org/mulch/issues).
+Have questions or ideas? Start a [Discussion](https://github.com/your-org/mulch/discussions) or open an [Issue](https://github.com/your-org/mulch/issues).
 
 ---
 
