@@ -25,7 +25,7 @@ Start here if you're new to Mulch:
 ## 🛠️ Features
 
 * Templated project scaffolding using `scaffold.json` and Jinja2
-* `mulch init`, `mulch prep`, and other CLI commands
+* `mulch seed`, `mulch src`, `mulch workspace` and other CLI commands
 * Pluggable directory layouts and naming conventions
 * Designed for use with `pipx`, Poetry, and version-controlled workflows
 
